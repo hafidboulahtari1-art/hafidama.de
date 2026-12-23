@@ -13,7 +13,6 @@ const ASSETS = [
   './marocco.png',
   './psg.png',
   './realmadrid.png',
-  './zalijmaroc-2.png',
   './zalijmaroc-4.png'
 ];
 
